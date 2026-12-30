@@ -31,13 +31,15 @@
       flex-shrink: 0;
     }
 
-    h1 {
+    h1,
+    .sitename {
       font-size: clamp(22px, 2vw, 26px);
       margin: 0;
       font-weight: 800;
       letter-spacing: -0.03em;
       white-space: nowrap;
       color: var(--heading-color);
+      font-family: var(--heading-font);
     }
 
     .logo-tag {
@@ -81,14 +83,18 @@
   @media (max-width: 1200px) {
     padding: 16px 0;
 
+    .container-fluid {
+      gap: 10px;
+    }
+
     .logo {
       order: 1;
     }
 
     .btn-getstarted {
       order: 2;
-      margin: 0 15px 0 0;
-      padding: 8px 18px;
+      margin: 0;
+      padding: 8px 16px;
     }
 
     .navmenu {
@@ -97,9 +103,42 @@
   }
 
   @media (max-width: 576px) {
+    .container-fluid {
+      gap: 8px;
+    }
+
+    .logo {
+      gap: 8px;
+      min-width: 0;
+
+      img {
+        height: 28px;
+        width: 28px;
+      }
+
+      h1,
+      .sitename {
+        font-size: 18px;
+      }
+    }
+
     .btn-getstarted {
-      font-size: 13px;
-      padding: 7px 14px;
+      font-size: 12px;
+      padding: 7px 12px;
+    }
+  }
+
+  @media (max-width: 359px) {
+    .logo {
+      h1,
+      .sitename {
+        font-size: 16px;
+      }
+    }
+
+    .btn-getstarted {
+      font-size: 11px;
+      padding: 6px 10px;
     }
   }
 
@@ -113,5 +152,6 @@
 /* Global Header on Scroll
 ------------------------------*/
 .scrolled .header {
-  --background-color: rgba(29, 27, 26, 0.96);
+  --background-color: rgba(29, 27, 26, 0.98);
+  backdrop-filter: blur(8px);
 }

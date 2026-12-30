@@ -11,11 +11,13 @@
     padding-left: 24px;
 
     .arc-mono {
+      display: block;
       font-size: 11px;
       color: var(--accent-color);
     }
 
     .figure {
+      display: block;
       font-family: var(--heading-font);
       font-size: 76px;
       font-weight: 700;
