@@ -24,8 +24,11 @@
     flex-shrink: 0;
 
     img {
-      max-height: 36px;
-      margin-right: 8px;
+      height: 34px;
+      width: 34px;
+      object-fit: contain;
+      margin-right: 0;
+      flex-shrink: 0;
     }
 
     h1 {

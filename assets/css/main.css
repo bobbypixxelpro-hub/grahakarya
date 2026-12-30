@@ -330,8 +330,11 @@ h6 {
 }
 
 .header .logo img {
-  max-height: 36px;
-  margin-right: 8px;
+  height: 34px;
+  width: 34px;
+  object-fit: contain;
+  margin-right: 0;
+  flex-shrink: 0;
 }
 
 .header .logo h1 {
