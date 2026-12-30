@@ -42,6 +42,7 @@
 .light-background {
   --background-color: #E8E6E1;
   --surface-color: #F8F7F4;
+  --accent-color: #A33B23;
 }
 
 .dark-background {
@@ -85,7 +86,7 @@ a {
 }
 
 a:hover {
-  color: color-mix(in srgb, var(--accent-color), transparent 25%);
+  color: var(--accent-color);
   text-decoration: none;
 }
 
@@ -164,7 +165,7 @@ h6 {
   height: 13px;
   border-left: 1px solid currentColor;
   border-right: 1px solid currentColor;
-  color: color-mix(in srgb, var(--default-color), transparent 35%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   font-family: var(--nav-font);
   font-size: 11px;
   letter-spacing: 0.05em;
@@ -222,7 +223,7 @@ h6 {
   font-size: 10px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   margin-bottom: 2px;
 }
 
@@ -941,6 +942,7 @@ h6 {
   color: var(--accent-color);
 }
 
+.footer .footer-newsletter h3,
 .footer .footer-newsletter h4 {
   font-size: 30px;
   font-weight: 700;
@@ -977,7 +979,7 @@ h6 {
 }
 
 .footer .footer-newsletter .newsletter-form input[type=email]::placeholder {
-  color: color-mix(in srgb, var(--default-color), transparent 50%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .footer .footer-newsletter .newsletter-form input[type=email]:focus-visible {
@@ -1028,6 +1030,7 @@ h6 {
   border-color: var(--accent-color);
 }
 
+.footer h3,
 .footer h4 {
   font-size: 16px;
   font-weight: 700;
@@ -1091,7 +1094,7 @@ h6 {
 
 .footer .licenses {
   font-size: 11px;
-  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .footer .copyright {
@@ -1265,7 +1268,7 @@ h6 {
   content: "/";
   display: inline-block;
   padding-right: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 40%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 @media (max-width: 992px) {
@@ -1417,7 +1420,7 @@ section,
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--background-color), transparent 45%) 0%, color-mix(in srgb, var(--background-color), transparent 30%) 45%, color-mix(in srgb, var(--background-color), transparent 4%) 100%);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--background-color), transparent 28%) 0%, color-mix(in srgb, var(--background-color), transparent 22%) 45%, color-mix(in srgb, var(--background-color), transparent 4%) 100%);
 }
 
 .hero .container {
@@ -1473,7 +1476,7 @@ section,
 .hero .title-block .tb-foot {
   font-family: var(--nav-font);
   font-size: 11px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   border-top: 1px solid color-mix(in srgb, var(--heading-color), transparent 70%);
 }
 
@@ -1498,7 +1501,7 @@ section,
   font-weight: 400;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   border-right: 1px solid color-mix(in srgb, var(--heading-color), transparent 86%);
   display: flex;
   align-items: center;
@@ -1585,7 +1588,7 @@ section,
   grid-row: 3;
   grid-column: 2;
   font-size: 11px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .practice .statement {
@@ -1621,7 +1624,7 @@ section,
 .practice .credentials .cred span {
   display: block;
   font-size: 11px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   margin-bottom: 6px;
 }
 
@@ -1661,7 +1664,7 @@ section,
 
 .practice .founders .founder span {
   font-size: 14px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .practice .founders .btn-arc-line {
@@ -1732,7 +1735,7 @@ section,
 
 .projects .project-card .project-meta span {
   font-size: 11px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   white-space: nowrap;
 }
 
@@ -1841,7 +1844,7 @@ section,
 .services .service-row p {
   margin: 0;
   font-size: 15px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .services .service-row .service-price {
@@ -1851,7 +1854,7 @@ section,
 .services .service-row .service-price small {
   display: block;
   font-size: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .services .service-row .service-price strong {
@@ -1864,7 +1867,7 @@ section,
 
 .services .service-row>i {
   font-size: 18px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   transition: 0.3s;
 }
 
@@ -2042,7 +2045,7 @@ section,
 
 .drawing-sheet .sheet-block .block-head .arc-mono {
   font-size: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .drawing-sheet .sheet-block .block-head strong {
@@ -2068,7 +2071,7 @@ section,
   font-weight: 400;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   border-right: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
   display: flex;
   align-items: center;
@@ -2100,7 +2103,7 @@ section,
   font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .drawing-sheet .sheet-block .revisions tr:last-child td {
@@ -2197,7 +2200,7 @@ section,
   font-family: var(--nav-font);
   font-size: 12px;
   font-weight: 500;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   margin-right: 8px;
   vertical-align: middle;
 }
@@ -2278,7 +2281,7 @@ section,
 
 .testimonials .scorecard .score .arc-mono {
   font-size: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .testimonials .scorecard .figures {
@@ -2353,7 +2356,7 @@ section,
 
 .testimonials .quote figcaption span {
   font-size: 14px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .testimonials .quote figcaption .project {
@@ -2377,7 +2380,7 @@ section,
   position: static;
   width: auto;
   font-size: 12px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .testimonials .quotes-nav .arrows {
@@ -2698,7 +2701,7 @@ section,
 .story .story-figure figcaption {
   margin-top: 10px;
   font-size: 11px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 @media (max-width: 576px) {
@@ -2826,7 +2829,7 @@ section,
   font-weight: 400;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   padding: 14px 20px;
   text-align: left;
   border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 70%);
@@ -2852,7 +2855,7 @@ section,
 .credentials .cred-note {
   margin: 18px 0 0;
   font-size: 15px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .credentials .cred-note i {
@@ -2966,7 +2969,7 @@ section,
 
 .fees .tier .sub {
   font-size: 14px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   padding-bottom: 20px;
   margin: 6px 0 20px;
   border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
@@ -3166,7 +3169,7 @@ section,
 
 .project-index .project-filters li .arc-mono {
   font-size: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .project-index .project-filters li:hover,
@@ -3216,7 +3219,7 @@ section,
 
 .project-index .pcard .pcard-meta span {
   font-size: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   white-space: nowrap;
 }
 
@@ -3286,7 +3289,7 @@ section,
 
 .press .press-list .proj {
   font-size: 11px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   text-align: right;
 }
 
@@ -3414,7 +3417,7 @@ section,
   padding: 4px 10px;
   border: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
   border-radius: var(--radius-button, 999px);
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .studio .person:hover img {
@@ -3459,12 +3462,12 @@ section,
 
 .careers .role .arc-mono {
   font-size: 11px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .careers .role i {
   font-size: 18px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   transition: 0.3s;
 }
 
@@ -3498,7 +3501,7 @@ section,
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   margin-bottom: 8px;
 }
 
@@ -3529,7 +3532,7 @@ section,
 .quote .quote-form input[type=tel]::placeholder,
 .quote .quote-form select::placeholder,
 .quote .quote-form textarea::placeholder {
-  color: color-mix(in srgb, var(--default-color), transparent 60%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .quote .quote-form button[type=submit] {
@@ -3735,7 +3738,7 @@ section,
 
 .service-detail .sd-side>.arc-mono {
   font-size: 11px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .service-detail .sd-nav {
@@ -3759,7 +3762,7 @@ section,
 
 .service-detail .sd-nav li a .arc-mono {
   font-size: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .service-detail .sd-nav li a:hover {
@@ -3856,7 +3859,7 @@ section,
   font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   padding: 10px 0;
   border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 60%);
   text-align: left;
@@ -3966,7 +3969,7 @@ section,
 
 .project-detail .pd-block .block-head .arc-mono {
   font-size: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
 }
 
 .project-detail .pd-block .block-head strong {
@@ -3992,7 +3995,7 @@ section,
   font-weight: 400;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  color: color-mix(in srgb, var(--default-color), transparent 12%);
   border-right: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
   display: flex;
   align-items: center;
