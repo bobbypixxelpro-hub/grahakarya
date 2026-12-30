@@ -4055,3 +4055,5 @@ section,
     padding: 24px;
   }
 }
+
+.btn-arc i,.btn-arc-line i,.navmenu a i{display:inline-block;width:1em;text-align:center}
