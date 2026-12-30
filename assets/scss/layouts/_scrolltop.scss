@@ -6,7 +6,7 @@
   position: fixed;
   visibility: hidden;
   opacity: 0;
-  right: 15px;
+  right: 17px;
   bottom: -15px;
   z-index: 99999;
   background-color: var(--accent-color);
@@ -29,6 +29,36 @@
   &.active {
     visibility: visible;
     opacity: 1;
-    bottom: 15px;
+    bottom: 74px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Floating WhatsApp Button
+--------------------------------------------------------------*/
+.whatsapp-float {
+  position: fixed;
+  right: 15px;
+  bottom: 15px;
+  z-index: 99998;
+  background-color: #25D366;
+  color: #ffffff;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  transition: transform 0.25s, background-color 0.25s, box-shadow 0.25s;
+
+  i {
+    font-size: 25px;
+    color: #ffffff;
+    line-height: 0;
+  }
+
+  &:hover {
+    background-color: #1ebe5d;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.34);
   }
 }

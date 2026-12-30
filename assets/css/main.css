@@ -489,11 +489,11 @@ h6 {
   .navmenu a:focus {
     position: relative;
     color: var(--nav-color);
-    padding: 14px 11px;
-    font-size: 12px;
+    padding: 14px 9px;
+    font-size: 11.5px;
     font-family: var(--nav-font);
     font-weight: 500;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.045em;
     text-transform: uppercase;
     display: flex;
     align-items: center;
@@ -505,9 +505,9 @@ h6 {
   @media (max-width: 1399px) {
     .navmenu a,
     .navmenu a:focus {
-      padding: 14px 9px;
-      font-size: 11.5px;
-      letter-spacing: 0.05em;
+      padding: 14px 7.5px;
+      font-size: 11px;
+      letter-spacing: 0.035em;
     }
   }
 
@@ -515,7 +515,7 @@ h6 {
   .navmenu a:focus i {
     font-size: 11px;
     line-height: 0;
-    margin-left: 6px;
+    margin-left: 5px;
     transition: transform 0.25s;
   }
 
@@ -528,8 +528,8 @@ h6 {
   .navmenu>ul>li>a:focus::after {
     content: "";
     position: absolute;
-    left: 11px;
-    right: 11px;
+    left: 9px;
+    right: 9px;
     bottom: 6px;
     height: 7px;
     border-left: 1px solid currentColor;
@@ -543,19 +543,19 @@ h6 {
   @media (max-width: 1399px) {
     .navmenu>ul>li>a::after,
     .navmenu>ul>li>a:focus::after {
-      left: 9px;
-      right: 9px;
+      left: 7.5px;
+      right: 7.5px;
     }
   }
 
   .navmenu>ul>li:last-child>a,
   .navmenu>ul>li:last-child>a:focus {
-    padding-right: 11px;
+    padding-right: 9px;
   }
 
   .navmenu>ul>li:last-child>a::after,
   .navmenu>ul>li:last-child>a:focus::after {
-    right: 11px;
+    right: 9px;
   }
 
   .navmenu>ul>li:hover>a,
@@ -1115,7 +1115,7 @@ h6 {
   position: fixed;
   visibility: hidden;
   opacity: 0;
-  right: 15px;
+  right: 17px;
   bottom: -15px;
   z-index: 99999;
   background-color: var(--accent-color);
@@ -1139,7 +1139,37 @@ h6 {
 .scroll-top.active {
   visibility: visible;
   opacity: 1;
+  bottom: 74px;
+}
+
+/*--------------------------------------------------------------
+# Floating WhatsApp Button
+--------------------------------------------------------------*/
+.whatsapp-float {
+  position: fixed;
+  right: 15px;
   bottom: 15px;
+  z-index: 99998;
+  background-color: #25D366;
+  color: #ffffff;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  transition: transform 0.25s, background-color 0.25s, box-shadow 0.25s;
+}
+
+.whatsapp-float i {
+  font-size: 25px;
+  color: #ffffff;
+  line-height: 0;
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebe5d;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.34);
 }
 
 /*--------------------------------------------------------------
