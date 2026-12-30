@@ -1,0 +1,133 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Practice Section
+--------------------------------------------------------------*/
+.practice {
+  .practice-figure {
+    display: grid;
+    grid-template-columns: 13px 1fr;
+    column-gap: 14px;
+    row-gap: 12px;
+    margin: 0;
+
+    .fig-h {
+      grid-row: 1;
+      grid-column: 1;
+    }
+
+    img {
+      grid-row: 1;
+      grid-column: 2;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: var(--radius-image, 14px);
+    }
+
+    .fig-w {
+      grid-row: 2;
+      grid-column: 2;
+    }
+
+    figcaption {
+      grid-row: 3;
+      grid-column: 2;
+      font-size: 11px;
+      color: color-mix(in srgb, var(--default-color), transparent 30%);
+    }
+  }
+
+  .statement {
+    font-family: var(--heading-font);
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    color: var(--heading-color);
+    margin-bottom: 22px;
+  }
+
+  .practice-body>p {
+    font-size: 17px;
+    max-width: 640px;
+  }
+
+  .credentials {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 36px 0;
+    border-top: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
+    border-left: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
+
+    .cred {
+      padding: 18px 20px;
+      background: var(--surface-color);
+      border-right: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
+      border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
+
+      span {
+        display: block;
+        font-size: 11px;
+        color: color-mix(in srgb, var(--default-color), transparent 30%);
+        margin-bottom: 6px;
+      }
+
+      strong {
+        font-family: var(--heading-font);
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--heading-color);
+      }
+    }
+  }
+
+  .founders {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+
+    .founder {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      img {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      strong {
+        display: block;
+        font-family: var(--heading-font);
+        font-size: 16px;
+        color: var(--heading-color);
+      }
+
+      span {
+        font-size: 14px;
+        color: color-mix(in srgb, var(--default-color), transparent 30%);
+      }
+    }
+
+    .btn-arc-line {
+      margin-left: auto;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .statement {
+      font-size: 21px;
+    }
+
+    .credentials {
+      grid-template-columns: 1fr;
+    }
+
+    .founders .btn-arc-line {
+      margin-left: 0;
+    }
+  }
+}

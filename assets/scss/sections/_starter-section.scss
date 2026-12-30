@@ -1,0 +1,31 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Starter Section Section
+--------------------------------------------------------------*/
+.starter-section {
+  .starter-sheet {
+    padding: 40px;
+    min-height: 260px;
+    border: 1px dashed color-mix(in srgb, var(--heading-color), transparent 65%);
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    align-items: flex-start;
+
+    p {
+      margin: 0;
+      font-size: 17px;
+      max-width: 620px;
+    }
+
+    .arc-dim {
+      align-self: stretch;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .starter-sheet {
+      padding: 24px;
+    }
+  }
+}

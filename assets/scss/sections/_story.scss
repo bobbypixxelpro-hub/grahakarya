@@ -1,0 +1,71 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Story Section
+--------------------------------------------------------------*/
+.story {
+  .story-lead {
+    font-family: var(--heading-font);
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--heading-color);
+    margin-bottom: 20px;
+  }
+
+  .ledger {
+    list-style: none;
+    padding: 0;
+    margin: 40px 0 0;
+    border-top: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
+
+    li {
+      display: grid;
+      grid-template-columns: 90px 1fr;
+      gap: 20px;
+      padding: 16px 0;
+      border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
+
+      .arc-mono {
+        color: var(--accent-color);
+        font-size: 13px;
+        padding-top: 3px;
+      }
+
+      p {
+        margin: 0;
+        font-size: 16px;
+      }
+    }
+  }
+
+  .story-figure {
+    margin: 0;
+    position: sticky;
+    top: 110px;
+
+    img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: var(--radius-image, 14px);
+      margin-bottom: 12px;
+    }
+
+    figcaption {
+      margin-top: 10px;
+      font-size: 11px;
+      color: color-mix(in srgb, var(--default-color), transparent 30%);
+    }
+  }
+
+  @media (max-width: 576px) {
+    .story-lead {
+      font-size: 20px;
+    }
+
+    .ledger li {
+      grid-template-columns: 1fr;
+      gap: 4px;
+    }
+  }
+}

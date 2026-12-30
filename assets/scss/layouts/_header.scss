@@ -1,0 +1,114 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Global Header
+--------------------------------------------------------------*/
+.header {
+  --background-color: rgba(0, 0, 0, 0);
+  --heading-color: #ffffff;
+  --accent-color: #B0432A;
+  --contrast-color: #ffffff;
+  color: var(--default-color);
+  background-color: var(--background-color);
+  padding: 22px 0;
+  transition: all 0.5s;
+  z-index: 997;
+  border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 85%);
+
+  .container-fluid {
+    gap: 20px;
+  }
+
+  .logo {
+    line-height: 1;
+    gap: 12px;
+    flex-shrink: 0;
+
+    img {
+      max-height: 36px;
+      margin-right: 8px;
+    }
+
+    h1 {
+      font-size: clamp(22px, 2vw, 26px);
+      margin: 0;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      white-space: nowrap;
+      color: var(--heading-color);
+    }
+
+    .logo-tag {
+      font-family: var(--nav-font);
+      font-size: 10.5px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      color: var(--heading-color);
+      opacity: 0.75;
+      padding-left: 12px;
+      border-left: 1px solid color-mix(in srgb, var(--heading-color), transparent 60%);
+
+      @media (max-width: 1279px) {
+        display: none;
+      }
+    }
+  }
+
+  .btn-getstarted,
+  .btn-getstarted:focus {
+    color: var(--contrast-color);
+    background: var(--accent-color);
+    font-family: var(--heading-font);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 10px 22px;
+    margin: 0;
+    border-radius: var(--radius-button, 999px);
+    transition: 0.3s;
+
+    &:hover {
+      color: var(--contrast-color);
+      background: color-mix(in srgb, var(--accent-color), var(--heading-color) 16%);
+    }
+  }
+
+  @media (max-width: 1200px) {
+    padding: 16px 0;
+
+    .logo {
+      order: 1;
+    }
+
+    .btn-getstarted {
+      order: 2;
+      margin: 0 15px 0 0;
+      padding: 8px 18px;
+    }
+
+    .navmenu {
+      order: 3;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .btn-getstarted {
+      font-size: 13px;
+      padding: 7px 14px;
+    }
+  }
+
+  .scrolled & {
+    padding: 14px 0;
+    border-bottom-color: transparent;
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.18);
+  }
+}
+
+/* Global Header on Scroll
+------------------------------*/
+.scrolled .header {
+  --background-color: rgba(29, 27, 26, 0.96);
+}

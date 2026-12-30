@@ -1,0 +1,134 @@
+/*--------------------------------------------------------------
+# Global Sections
+--------------------------------------------------------------*/
+section,
+.section {
+  color: var(--default-color);
+  background-color: var(--background-color);
+  padding: 60px 0;
+  scroll-margin-top: 90px;
+  overflow: clip;
+}
+
+@media (max-width: 1199px) {
+
+  section,
+  .section {
+    scroll-margin-top: 66px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Global Section Titles
+--------------------------------------------------------------*/
+.section-title {
+  text-align: left;
+  padding-bottom: 52px;
+  position: relative;
+
+  .subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--nav-font);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 16px;
+
+    &::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border: 1px solid currentColor;
+      transform: rotate(45deg);
+    }
+  }
+
+  h2 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.06;
+    letter-spacing: -0.025em;
+    max-width: 780px;
+    margin: 0 0 22px;
+  }
+
+  .title-decoration {
+    display: flex;
+    align-items: center;
+    width: 150px;
+    height: 11px;
+    margin-bottom: 20px;
+    color: color-mix(in srgb, var(--heading-color), transparent 45%);
+
+    span {
+      display: block;
+      background: currentColor;
+
+      &:nth-child(1),
+      &:nth-child(3) {
+        width: 1px;
+        height: 11px;
+      }
+
+      &:nth-child(2) {
+        flex: 1;
+        height: 1px;
+      }
+    }
+  }
+
+  p {
+    margin: 0;
+    font-size: 17px;
+    max-width: 620px;
+    color: color-mix(in srgb, var(--default-color), transparent 15%);
+  }
+
+  @media (max-width: 992px) {
+    h2 {
+      font-size: 36px;
+    }
+  }
+
+  @media (max-width: 576px) {
+    padding-bottom: 36px;
+
+    h2 {
+      font-size: 29px;
+    }
+  }
+}
+
+@import './sections/_hero.scss';
+@import './sections/_practice.scss';
+@import './sections/_projects.scss';
+@import './sections/_services.scss';
+@import './sections/_drawing-sheet.scss';
+@import './sections/_process.scss';
+@import './sections/_testimonials.scss';
+@import './sections/_faq.scss';
+@import './sections/_cta.scss';
+@import './sections/_story.scss';
+@import './sections/_principles.scss';
+@import './sections/_stats.scss';
+@import './sections/_credentials.scss';
+@import './sections/_service-list.scss';
+@import './sections/_fees.scss';
+@import './sections/_services-faq.scss';
+@import './sections/_services-cta.scss';
+@import './sections/_project-index.scss';
+@import './sections/_press.scss';
+@import './sections/_project-cta.scss';
+@import './sections/_founders.scss';
+@import './sections/_studio.scss';
+@import './sections/_careers.scss';
+@import './sections/_quote.scss';
+@import './sections/_visit.scss';
+@import './sections/_contact-faq.scss';
+@import './sections/_service-detail.scss';
+@import './sections/_project-detail.scss';
+@import './sections/_starter-section.scss';

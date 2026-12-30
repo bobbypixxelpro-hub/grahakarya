@@ -1,0 +1,41 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Project Cta Section
+--------------------------------------------------------------*/
+.project-cta {
+  .band {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+    padding-top: 32px;
+    border-top: 1px solid color-mix(in srgb, var(--heading-color), transparent 60%);
+
+    .arc-mono {
+      font-size: 11px;
+      color: var(--accent-color);
+    }
+
+    h2 {
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      max-width: 720px;
+      margin: 12px 0 0;
+    }
+  }
+
+  .band-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  @media (max-width: 576px) {
+    .band h2 {
+      font-size: 28px;
+    }
+  }
+}

@@ -1,0 +1,66 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Careers Section
+--------------------------------------------------------------*/
+.careers {
+  .roles {
+    border-top: 1px solid color-mix(in srgb, var(--heading-color), transparent 60%);
+  }
+
+  .role {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 140px 190px 24px;
+    gap: 20px;
+    align-items: center;
+    padding: 24px 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--heading-color), transparent 82%);
+    color: var(--default-color);
+
+    h3 {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 4px;
+      transition: color 0.3s;
+    }
+
+    p {
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .arc-mono {
+      font-size: 11px;
+      color: color-mix(in srgb, var(--default-color), transparent 30%);
+    }
+
+    i {
+      font-size: 18px;
+      color: color-mix(in srgb, var(--default-color), transparent 30%);
+      transition: 0.3s;
+    }
+
+    &:hover {
+
+      h3,
+      i {
+        color: var(--accent-color);
+      }
+    }
+  }
+
+  .roles-note {
+    margin: 22px 0 0;
+    font-size: 15px;
+  }
+
+  @media (max-width: 768px) {
+    .role {
+      grid-template-columns: 1fr auto;
+      gap: 6px 16px;
+
+      .role-main {
+        grid-column: 1 / -1;
+      }
+    }
+  }
+}

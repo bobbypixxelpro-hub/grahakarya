@@ -1,0 +1,42 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Founders Section
+--------------------------------------------------------------*/
+.founders {
+  .founder {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 28px;
+    align-items: start;
+
+    img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: var(--radius-image, 14px);
+    }
+
+    .arc-mono {
+      font-size: 11px;
+      color: var(--accent-color);
+    }
+
+    h3 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 10px 0 14px;
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .founder {
+      grid-template-columns: 1fr;
+    }
+  }
+}

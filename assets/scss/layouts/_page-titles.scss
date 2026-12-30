@@ -1,0 +1,101 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Global Page Titles & Breadcrumbs
+--------------------------------------------------------------*/
+.page-title {
+  color: var(--default-color);
+  background-color: var(--background-color);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 190px 0 70px 0;
+  text-align: left;
+  position: relative;
+
+  &:before {
+    content: '';
+    background: linear-gradient(90deg, color-mix(in srgb, var(--background-color), transparent 8%) 0%, color-mix(in srgb, var(--background-color), transparent 35%) 70%, color-mix(in srgb, var(--background-color), transparent 55%) 100%);
+    position: absolute;
+    inset: 0;
+  }
+
+  .subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--nav-font);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 14px;
+
+    &::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border: 1px solid currentColor;
+      transform: rotate(45deg);
+    }
+  }
+
+  h1 {
+    font-size: 64px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+    margin-bottom: 16px;
+  }
+
+  p {
+    max-width: 560px;
+    font-size: 17px;
+    margin-bottom: 34px;
+  }
+
+  .breadcrumbs {
+    padding-top: 16px;
+    border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 75%);
+
+    ol {
+      display: flex;
+      flex-wrap: wrap;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-family: var(--nav-font);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+
+      a {
+        color: var(--heading-color);
+      }
+
+      li+li {
+        padding-left: 10px;
+      }
+
+      li+li::before {
+        content: "/";
+        display: inline-block;
+        padding-right: 10px;
+        color: color-mix(in srgb, var(--default-color), transparent 40%);
+      }
+    }
+  }
+
+  @media (max-width: 992px) {
+    padding: 160px 0 56px;
+
+    h1 {
+      font-size: 48px;
+    }
+  }
+
+  @media (max-width: 576px) {
+    h1 {
+      font-size: 38px;
+    }
+  }
+}

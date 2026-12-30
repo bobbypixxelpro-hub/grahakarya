@@ -1,0 +1,47 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Stats Section
+--------------------------------------------------------------*/
+.stats {
+  padding: 90px 0;
+
+  .stat {
+    padding: 8px 28px 8px 0;
+    border-left: 1px solid color-mix(in srgb, var(--heading-color), transparent 80%);
+    padding-left: 24px;
+
+    .arc-mono {
+      font-size: 11px;
+      color: var(--accent-color);
+    }
+
+    .figure {
+      font-family: var(--heading-font);
+      font-size: 76px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      color: var(--heading-color);
+      margin: 14px 0 12px;
+    }
+
+    p {
+      margin: 0;
+      font-size: 15px;
+    }
+  }
+
+  .stats-dim {
+    margin-top: 56px;
+  }
+
+  @media (max-width: 992px) {
+    .stat {
+      margin-bottom: 36px;
+
+      .figure {
+        font-size: 60px;
+      }
+    }
+  }
+}
