@@ -129,11 +129,6 @@
       "statusCode": 301
     },
     {
-      "source": "/project-details.html",
-      "destination": "/project-details",
-      "statusCode": 301
-    },
-    {
       "source": "/projects.html",
       "destination": "/projects",
       "statusCode": 301
@@ -146,6 +141,61 @@
     {
       "source": "/team.html",
       "destination": "/team",
+      "statusCode": 301
+    },
+    {
+      "source": "/project-details.html",
+      "destination": "/project-details",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-seminar-kit-forum-ekonomi.html",
+      "destination": "/proyek-seminar-kit-forum-ekonomi",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-workshop-kit-desain-produk.html",
+      "destination": "/proyek-workshop-kit-desain-produk",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-hampers-mandiri-group.html",
+      "destination": "/proyek-hampers-mandiri-group",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-studio-pantry-kemang.html",
+      "destination": "/proyek-studio-pantry-kemang",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-kantor-pusat-pressroom.html",
+      "destination": "/proyek-kantor-pusat-pressroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-welcome-kit-fintech.html",
+      "destination": "/proyek-welcome-kit-fintech",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-merchandise-festival-kreatif.html",
+      "destination": "/proyek-merchandise-festival-kreatif",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-firma-hukum-nusantara.html",
+      "destination": "/proyek-firma-hukum-nusantara",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-souvenir-rapat-bumn.html",
+      "destination": "/proyek-souvenir-rapat-bumn",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-studio-showroom-kemang.html",
+      "destination": "/proyek-studio-showroom-kemang",
       "statusCode": 301
     }
   ]
