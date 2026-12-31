@@ -4624,6 +4624,19 @@ section,
   color: color-mix(in srgb, var(--default-color), transparent 10%);
 }
 
+.gk-article-content .sd-list li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 10px;
+}
+
+.gk-article-content .sd-list li i {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  color: #A33B23;
+}
+
 .gk-404-section {
   background: var(--background-color);
   padding: 140px 0 90px;
