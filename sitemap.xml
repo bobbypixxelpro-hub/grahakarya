@@ -6,15 +6,15 @@
   </url>
   <url>
     <loc>https://grahakarya.vercel.app/about.html</loc>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://grahakarya.vercel.app/services.html</loc>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://grahakarya.vercel.app/service-details.html</loc>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://grahakarya.vercel.app/projects.html</loc>
@@ -30,10 +30,38 @@
   </url>
   <url>
     <loc>https://grahakarya.vercel.app/contact.html</loc>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://grahakarya.vercel.app/starter-page.html</loc>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grahakarya.vercel.app/blog.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://grahakarya.vercel.app/blog-seminar-kit.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grahakarya.vercel.app/blog-merchandise.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grahakarya.vercel.app/blog-hampers.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grahakarya.vercel.app/blog-souvenir-kantor.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grahakarya.vercel.app/blog-jasa-arsitek.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grahakarya.vercel.app/blog-anggaran-timeline.html</loc>
+    <priority>0.7</priority>
   </url>
 </urlset>

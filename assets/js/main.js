@@ -140,4 +140,88 @@
     });
   }
 
+  /* Blog search & category filter */
+  const blogGrid = document.getElementById('blog-grid');
+  if (blogGrid) {
+    const searchForm = document.getElementById('blog-search-form');
+    const searchInput = document.getElementById('blog-search-input');
+    const countEl = document.getElementById('blog-count');
+    const emptyEl = document.getElementById('blog-empty');
+    const filterBtns = document.querySelectorAll('.gk-filter-btn');
+    const cards = Array.from(blogGrid.querySelectorAll('[data-blog-item]'));
+    let activeCat = 'all';
+
+    function filterBlogs() {
+      const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(function(card) {
+        const cat = card.getAttribute('data-category') || '';
+        const text = (card.textContent || '').toLowerCase();
+        const matchCat = activeCat === 'all' || cat === activeCat;
+        const matchQ = !q || text.indexOf(q) !== -1;
+        if (matchCat && matchQ) {
+          card.style.display = '';
+          visible++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      if (countEl) countEl.textContent = String(visible);
+      if (emptyEl) emptyEl.style.display = visible === 0 ? 'block' : 'none';
+    }
+
+    if (searchForm) {
+      searchForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        filterBlogs();
+      });
+    }
+    if (searchInput) {
+      searchInput.addEventListener('input', filterBlogs);
+    }
+    filterBtns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        filterBtns.forEach(function(b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        activeCat = btn.getAttribute('data-filter') || 'all';
+        filterBlogs();
+      });
+    });
+  }
+
+  /* Copy article link */
+  document.querySelectorAll('[data-share-url]').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      const orig = btn.textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(window.location.href).then(function() {
+          btn.textContent = 'Tautan Disalin!';
+          setTimeout(function() { btn.textContent = orig; }, 2000);
+        });
+      } else {
+        btn.textContent = window.location.href;
+      }
+    });
+  });
+
+  /* Active TOC link on scroll */
+  const tocLinks = Array.from(document.querySelectorAll('.gk-toc-list a[href^="#"]'));
+  if (tocLinks.length) {
+    const headings = tocLinks.map(function(a) {
+      return document.querySelector(a.getAttribute('href'));
+    }).filter(Boolean);
+
+    function updateToc() {
+      let current = headings[0];
+      headings.forEach(function(h) {
+        if (h.getBoundingClientRect().top <= 140) current = h;
+      });
+      tocLinks.forEach(function(a) {
+        a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+      });
+    }
+    window.addEventListener('scroll', updateToc, { passive: true });
+    updateToc();
+  }
+
 })();
