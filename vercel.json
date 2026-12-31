@@ -1,4 +1,6 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/assets/(.*)",
@@ -8,6 +10,143 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/starter-page.html",
+      "destination": "/panduan-pemesanan",
+      "statusCode": 301
+    },
+    {
+      "source": "/starter-page",
+      "destination": "/panduan-pemesanan",
+      "statusCode": 301
+    },
+    {
+      "source": "/service-details.html",
+      "destination": "/layanan-souvenir-kantor",
+      "statusCode": 301
+    },
+    {
+      "source": "/service-details",
+      "destination": "/layanan-souvenir-kantor",
+      "statusCode": 301
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-anggaran-timeline.html",
+      "destination": "/blog-anggaran-timeline",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-hampers.html",
+      "destination": "/blog-hampers",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-jasa-arsitek.html",
+      "destination": "/blog-jasa-arsitek",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-merchandise.html",
+      "destination": "/blog-merchandise",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-seminar-kit.html",
+      "destination": "/blog-seminar-kit",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-souvenir-kantor.html",
+      "destination": "/blog-souvenir-kantor",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/galeri.html",
+      "destination": "/galeri",
+      "statusCode": 301
+    },
+    {
+      "source": "/katalog.html",
+      "destination": "/katalog",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-arsitek-interior.html",
+      "destination": "/layanan-arsitek-interior",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-hampers.html",
+      "destination": "/layanan-hampers",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-merchandise.html",
+      "destination": "/layanan-merchandise",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-paket-custom.html",
+      "destination": "/layanan-paket-custom",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-seminar-kit.html",
+      "destination": "/layanan-seminar-kit",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-souvenir-kantor.html",
+      "destination": "/layanan-souvenir-kantor",
+      "statusCode": 301
+    },
+    {
+      "source": "/panduan-pemesanan.html",
+      "destination": "/panduan-pemesanan",
+      "statusCode": 301
+    },
+    {
+      "source": "/project-details.html",
+      "destination": "/project-details",
+      "statusCode": 301
+    },
+    {
+      "source": "/projects.html",
+      "destination": "/projects",
+      "statusCode": 301
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services",
+      "statusCode": 301
+    },
+    {
+      "source": "/team.html",
+      "destination": "/team",
+      "statusCode": 301
     }
   ]
 }
