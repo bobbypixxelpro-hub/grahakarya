@@ -30,12 +30,222 @@
     },
     {
       "source": "/service-details.html",
-      "destination": "/layanan-souvenir-kantor",
+      "destination": "/services",
       "statusCode": 301
     },
     {
       "source": "/service-details",
-      "destination": "/layanan-souvenir-kantor",
+      "destination": "/services",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-seminar-kit.html",
+      "destination": "/layanan-arsitek-hunian",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-seminar-kit",
+      "destination": "/layanan-arsitek-hunian",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-merchandise.html",
+      "destination": "/layanan-komersial-kafe",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-merchandise",
+      "destination": "/layanan-komersial-kafe",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-hampers.html",
+      "destination": "/layanan-renovasi-fasad",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-hampers",
+      "destination": "/layanan-renovasi-fasad",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-souvenir-kantor.html",
+      "destination": "/layanan-interior-kantor",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-souvenir-kantor",
+      "destination": "/layanan-interior-kantor",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-seminar-kit.html",
+      "destination": "/blog-desain-rumah-tropis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-seminar-kit",
+      "destination": "/blog-desain-rumah-tropis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-merchandise.html",
+      "destination": "/blog-material-arsitektur",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-merchandise",
+      "destination": "/blog-material-arsitektur",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-hampers.html",
+      "destination": "/blog-renovasi-bangunan",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-hampers",
+      "destination": "/blog-renovasi-bangunan",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-souvenir-kantor.html",
+      "destination": "/blog-interior-kantor",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-souvenir-kantor",
+      "destination": "/blog-interior-kantor",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-seminar-kit-forum-ekonomi.html",
+      "destination": "/proyek-kantor-pusat-pressroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-seminar-kit-forum-ekonomi",
+      "destination": "/proyek-kantor-pusat-pressroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-workshop-kit-desain-produk.html",
+      "destination": "/proyek-studio-pantry-sawojajar",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-workshop-kit-desain-produk",
+      "destination": "/proyek-studio-pantry-sawojajar",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-hampers-mandiri-group.html",
+      "destination": "/proyek-butik-galeri-klojen",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-hampers-mandiri-group",
+      "destination": "/proyek-butik-galeri-klojen",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-welcome-kit-fintech.html",
+      "destination": "/proyek-firma-hukum-nusantara",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-welcome-kit-fintech",
+      "destination": "/proyek-firma-hukum-nusantara",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-merchandise-festival-kreatif.html",
+      "destination": "/proyek-kafe-roastery-soehat",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-merchandise-festival-kreatif",
+      "destination": "/proyek-kafe-roastery-soehat",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-souvenir-rapat-bumn.html",
+      "destination": "/proyek-studio-showroom-dinoyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-souvenir-rapat-bumn",
+      "destination": "/proyek-studio-showroom-dinoyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-rumah-tropis-kemang.html",
+      "destination": "/proyek-rumah-tropis-ijen",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-rumah-tropis-kemang",
+      "destination": "/proyek-rumah-tropis-ijen",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-hunian-minimalis-bintaro.html",
+      "destination": "/proyek-hunian-minimalis-tlogomas",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-hunian-minimalis-bintaro",
+      "destination": "/proyek-hunian-minimalis-tlogomas",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-vila-courtyard-bandung.html",
+      "destination": "/proyek-vila-courtyard-batu",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-vila-courtyard-bandung",
+      "destination": "/proyek-vila-courtyard-batu",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-kafe-roastery-senopati.html",
+      "destination": "/proyek-kafe-roastery-soehat",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-kafe-roastery-senopati",
+      "destination": "/proyek-kafe-roastery-soehat",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-butik-galeri-menteng.html",
+      "destination": "/proyek-butik-galeri-klojen",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-butik-galeri-menteng",
+      "destination": "/proyek-butik-galeri-klojen",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-studio-pantry-kemang.html",
+      "destination": "/proyek-studio-pantry-sawojajar",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-studio-pantry-kemang",
+      "destination": "/proyek-studio-pantry-sawojajar",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-studio-showroom-kemang.html",
+      "destination": "/proyek-studio-showroom-dinoyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-studio-showroom-kemang",
+      "destination": "/proyek-studio-showroom-dinoyo",
       "statusCode": 301
     },
     {
@@ -44,13 +254,23 @@
       "statusCode": 301
     },
     {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
       "source": "/blog-anggaran-timeline.html",
       "destination": "/blog-anggaran-timeline",
       "statusCode": 301
     },
     {
-      "source": "/blog-hampers.html",
-      "destination": "/blog-hampers",
+      "source": "/blog-desain-rumah-tropis.html",
+      "destination": "/blog-desain-rumah-tropis",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-interior-kantor.html",
+      "destination": "/blog-interior-kantor",
       "statusCode": 301
     },
     {
@@ -59,23 +279,13 @@
       "statusCode": 301
     },
     {
-      "source": "/blog-merchandise.html",
-      "destination": "/blog-merchandise",
+      "source": "/blog-material-arsitektur.html",
+      "destination": "/blog-material-arsitektur",
       "statusCode": 301
     },
     {
-      "source": "/blog-seminar-kit.html",
-      "destination": "/blog-seminar-kit",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog-souvenir-kantor.html",
-      "destination": "/blog-souvenir-kantor",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog.html",
-      "destination": "/blog",
+      "source": "/blog-renovasi-bangunan.html",
+      "destination": "/blog-renovasi-bangunan",
       "statusCode": 301
     },
     {
@@ -94,18 +304,23 @@
       "statusCode": 301
     },
     {
+      "source": "/layanan-arsitek-hunian.html",
+      "destination": "/layanan-arsitek-hunian",
+      "statusCode": 301
+    },
+    {
       "source": "/layanan-arsitek-interior.html",
       "destination": "/layanan-arsitek-interior",
       "statusCode": 301
     },
     {
-      "source": "/layanan-hampers.html",
-      "destination": "/layanan-hampers",
+      "source": "/layanan-interior-kantor.html",
+      "destination": "/layanan-interior-kantor",
       "statusCode": 301
     },
     {
-      "source": "/layanan-merchandise.html",
-      "destination": "/layanan-merchandise",
+      "source": "/layanan-komersial-kafe.html",
+      "destination": "/layanan-komersial-kafe",
       "statusCode": 301
     },
     {
@@ -114,13 +329,8 @@
       "statusCode": 301
     },
     {
-      "source": "/layanan-seminar-kit.html",
-      "destination": "/layanan-seminar-kit",
-      "statusCode": 301
-    },
-    {
-      "source": "/layanan-souvenir-kantor.html",
-      "destination": "/layanan-souvenir-kantor",
+      "source": "/layanan-renovasi-fasad.html",
+      "destination": "/layanan-renovasi-fasad",
       "statusCode": 301
     },
     {
@@ -129,8 +339,58 @@
       "statusCode": 301
     },
     {
+      "source": "/project-details.html",
+      "destination": "/project-details",
+      "statusCode": 301
+    },
+    {
       "source": "/projects.html",
       "destination": "/projects",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-butik-galeri-klojen.html",
+      "destination": "/proyek-butik-galeri-klojen",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-firma-hukum-nusantara.html",
+      "destination": "/proyek-firma-hukum-nusantara",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-hunian-minimalis-tlogomas.html",
+      "destination": "/proyek-hunian-minimalis-tlogomas",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-kafe-roastery-soehat.html",
+      "destination": "/proyek-kafe-roastery-soehat",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-kantor-pusat-pressroom.html",
+      "destination": "/proyek-kantor-pusat-pressroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-rumah-tropis-ijen.html",
+      "destination": "/proyek-rumah-tropis-ijen",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-studio-pantry-sawojajar.html",
+      "destination": "/proyek-studio-pantry-sawojajar",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-studio-showroom-dinoyo.html",
+      "destination": "/proyek-studio-showroom-dinoyo",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-vila-courtyard-batu.html",
+      "destination": "/proyek-vila-courtyard-batu",
       "statusCode": 301
     },
     {
@@ -141,61 +401,6 @@
     {
       "source": "/team.html",
       "destination": "/team",
-      "statusCode": 301
-    },
-    {
-      "source": "/project-details.html",
-      "destination": "/project-details",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-seminar-kit-forum-ekonomi.html",
-      "destination": "/proyek-seminar-kit-forum-ekonomi",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-workshop-kit-desain-produk.html",
-      "destination": "/proyek-workshop-kit-desain-produk",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-hampers-mandiri-group.html",
-      "destination": "/proyek-hampers-mandiri-group",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-studio-pantry-kemang.html",
-      "destination": "/proyek-studio-pantry-kemang",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-kantor-pusat-pressroom.html",
-      "destination": "/proyek-kantor-pusat-pressroom",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-welcome-kit-fintech.html",
-      "destination": "/proyek-welcome-kit-fintech",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-merchandise-festival-kreatif.html",
-      "destination": "/proyek-merchandise-festival-kreatif",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-firma-hukum-nusantara.html",
-      "destination": "/proyek-firma-hukum-nusantara",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-souvenir-rapat-bumn.html",
-      "destination": "/proyek-souvenir-rapat-bumn",
-      "statusCode": 301
-    },
-    {
-      "source": "/proyek-studio-showroom-kemang.html",
-      "destination": "/proyek-studio-showroom-kemang",
       "statusCode": 301
     }
   ]
