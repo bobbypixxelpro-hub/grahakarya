@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://grahakarya.vercel.app/sitemap.xml
+Sitemap: https://karsaruang.vercel.app/sitemap.xml

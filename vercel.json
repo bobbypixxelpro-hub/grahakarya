@@ -79,6 +79,36 @@
       "statusCode": 301
     },
     {
+      "source": "/layanan-arsitek-interior.html",
+      "destination": "/layanan-desain-bangun",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-arsitek-interior",
+      "destination": "/layanan-desain-bangun",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-paket-custom.html",
+      "destination": "/layanan-gambar-kerja-rab",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-paket-custom",
+      "destination": "/layanan-gambar-kerja-rab",
+      "statusCode": 301
+    },
+    {
+      "source": "/project-details.html",
+      "destination": "/proyek-kantor-kolaborasi-artha",
+      "statusCode": 301
+    },
+    {
+      "source": "/project-details",
+      "destination": "/proyek-kantor-kolaborasi-artha",
+      "statusCode": 301
+    },
+    {
       "source": "/blog-seminar-kit.html",
       "destination": "/blog-desain-rumah-tropis",
       "statusCode": 301
@@ -304,13 +334,23 @@
       "statusCode": 301
     },
     {
+      "source": "/kebijakan-privasi.html",
+      "destination": "/kebijakan-privasi",
+      "statusCode": 301
+    },
+    {
       "source": "/layanan-arsitek-hunian.html",
       "destination": "/layanan-arsitek-hunian",
       "statusCode": 301
     },
     {
-      "source": "/layanan-arsitek-interior.html",
-      "destination": "/layanan-arsitek-interior",
+      "source": "/layanan-desain-bangun.html",
+      "destination": "/layanan-desain-bangun",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan-gambar-kerja-rab.html",
+      "destination": "/layanan-gambar-kerja-rab",
       "statusCode": 301
     },
     {
@@ -324,11 +364,6 @@
       "statusCode": 301
     },
     {
-      "source": "/layanan-paket-custom.html",
-      "destination": "/layanan-paket-custom",
-      "statusCode": 301
-    },
-    {
       "source": "/layanan-renovasi-fasad.html",
       "destination": "/layanan-renovasi-fasad",
       "statusCode": 301
@@ -336,11 +371,6 @@
     {
       "source": "/panduan-pemesanan.html",
       "destination": "/panduan-pemesanan",
-      "statusCode": 301
-    },
-    {
-      "source": "/project-details.html",
-      "destination": "/project-details",
       "statusCode": 301
     },
     {
@@ -366,6 +396,11 @@
     {
       "source": "/proyek-kafe-roastery-soehat.html",
       "destination": "/proyek-kafe-roastery-soehat",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek-kantor-kolaborasi-artha.html",
+      "destination": "/proyek-kantor-kolaborasi-artha",
       "statusCode": 301
     },
     {
@@ -396,6 +431,11 @@
     {
       "source": "/services.html",
       "destination": "/services",
+      "statusCode": 301
+    },
+    {
+      "source": "/syarat-ketentuan.html",
+      "destination": "/syarat-ketentuan",
       "statusCode": 301
     },
     {
